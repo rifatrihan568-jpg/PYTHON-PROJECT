@@ -26,14 +26,14 @@ st.sidebar.title("Dashboard Controls")
 # DATA UPLOAD
 # -------------------------------
 
-uploaded_file = st.sidebar.file_uploader(
-    "Upload Shopping Trends CSV",
-    type=['csv']
-)
+# uploaded_file = st.sidebar.file_uploader(
+#     "Upload Shopping Trends CSV",
+#     type=['csv']
+# )
 
-if uploaded_file is None:
-    st.info("Please upload your shopping_trends.csv file.")
-    st.stop()
+# if uploaded_file is None:
+#     st.info("Please upload your shopping_trends.csv file.")
+#     st.stop()
 
 @st.cache_data
 def load_data():
